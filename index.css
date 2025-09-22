@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background-color: #fdfcf8; }
+
+
+/* small helpers to mimic previous styles */
+.font-serif { font-family: 'Playfair Display', serif; }
+
+
+/* hero slide opacity transition (Tailwind handles most utilities) */
+.hero-slide-transition { transition: opacity 1.5s ease-in-out; }
+
+
+/* testimonial track uses inline transform, add smooth transition */
+.testimonial-track { transition: transform 0.5s ease-in-out; }
